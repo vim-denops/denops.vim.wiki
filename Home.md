@@ -3,10 +3,10 @@ The denops.vim enables to create vim/nvim plugins with [deno](https://deno.land)
 
 # Table of contents
 
-- Create plugin via denops.vim
-- Create module and publishing
-- FAQ
-- Related projects
+- [Create plugin via denops.vim](#create-plugin-via-denopsvim)
+- [Create module and publishing](##create-module-and-publishing)
+- [FAQ](#faq)
+- [Related projects](#related-projects)
 
 
 ## Create plugin via denops.vim
