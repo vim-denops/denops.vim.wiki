@@ -1,4 +1,4 @@
-The denops.vim enables to create vim/nvim plugins with [deno](https://deno.land).
+The denops.vim enables you to create vim/nvim plugins with [deno](https://deno.land).
 
 
 # Table of contents
