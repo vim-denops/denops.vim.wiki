@@ -32,7 +32,7 @@ Denops は基本 [セマンティック バージョニング 2.0.0](https://sem
    - Slack の [#tech-denops](https://vim-jp.slack.com/archives/C01N4L5362D) で人柱を募集
 1. メジャーバージョンアップデート時にしか行えない変更を適用
    - サポート対象 Vim/Neovim/Deno のバージョン更新
-   - `DEPRECATED:` マークがついたドキュメントを `OBSOLATE:` に変更
+   - `DEPRECATED:` マークがついたドキュメントを `OBSOLETE:` に変更
    - `DEPRECATED:` マークがついた機能を削除
    - `OBSOLETE:` マークが付いたドキュメントを削除
 1. しばらくプレリリースブランチを使用して様子を見る
