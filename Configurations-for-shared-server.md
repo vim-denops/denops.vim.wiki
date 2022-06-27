@@ -10,6 +10,11 @@ if has('nvim')
     \	'deno run -A --no-check ' . s:denops_path . '/denops/@denops-private/cli.ts',
     \	{'detach': v:true}
     \)
+else
+    call job_start(
+    \   'deno run -A --no-check ' . s:denops_path . '/denops/@denops-private/cli.ts',
+    \   {'stoponexit': ''}
+    \)
 endif
 ```
 
