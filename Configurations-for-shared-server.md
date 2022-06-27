@@ -1,6 +1,4 @@
-# Linux
-
-## From vim/neovim
+# From vim/neovim
 
 ```vim
 let g:denops_server_addr = '127.0.0.1:32123'
@@ -14,6 +12,8 @@ if has('nvim')
     \)
 endif
 ```
+
+# Linux
 
 # Mac OS
 
