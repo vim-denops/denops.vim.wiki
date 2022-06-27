@@ -4,7 +4,9 @@
 
 ```vim
 let g:denops_server_addr = '127.0.0.1:32123'
-let s:denops_path = 'DENOPS_DIR_PATH' " If you use dein, you can get via `dein#get('denops.vim').path`
+" If you use dein.vim, you can get via `dein#get('denops.vim').path`.
+" Or if you are using jetpack.vim, you can use `jetpack#get('denops.vim').path`.
+let s:denops_path = 'DENOPS_DIR_PATH'
 if has('nvim')
     call jobstart(
     \	'deno run -A --no-check ' . s:denops_path . '/denops/@denops-private/cli.ts',
