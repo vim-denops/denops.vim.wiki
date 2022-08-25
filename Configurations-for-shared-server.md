@@ -1,3 +1,7 @@
+# System service/daemon
+
+Use https://github.com/vim-denops/denops-shared-server.vim
+
 # From vim/neovim
 
 ```vim
