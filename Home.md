@@ -1,29 +1,36 @@
-The denops.vim enables you to create vim/nvim plugins with [deno](https://deno.land).
+# FAQ
 
+## How to find the reason why denops.vim does not work?
 
-# Table of contents
+Users can find the detailed reason by using `checkhealth` command in Neovim or `CheckHealth` command in Vim with [rhysd/vim-healthcheck](https://github.com/rhysd/vim-healthcheck) like
 
-- [Create plugin via denops.vim](#create-plugin-via-denopsvim)
-- [Create module and publishing](##create-module-and-publishing)
-- [FAQ](#faq)
-- [Related projects](#related-projects)
+Neovim
 
+```
+denops: health#denops#check
+========================================================================
+  - INFO: Supported Deno version: `1.28.0`
+  - INFO: Detected Deno version: `1.26.2`
+  - ERROR: Unsupported Deno version is detected. You need to upgrade it to `1.28.0` or later.
+  - INFO: Supported Neovim version: `0.8.0`
+  - INFO: Detected Neovim version: `0.8.2`
+  - OK: Neovim version check: passed
+  - INFO: Denops status: `stopped`
+  - ERROR: Denops is stopped. Execute `:message` command to find reasons.
+```
 
-## Create plugin via denops.vim
+Vim with [rhysd/vim-healthcheck](https://github.com/rhysd/vim-healthcheck)
 
-TBD
+```
+denops: health#denops#check
+========================================================================
+  - INFO: Supported Deno version: `1.28.0`
+  - INFO: Detected Deno version: `1.26.2`
+  - ERROR: Unsupported Deno version is detected. You need to upgrade it to `1.28.0` or later.
+  - INFO: Supported Vim version: `9.0.0472`
+  - INFO: Detected Vim version: `9.0.1151`
+  - OK: Vim version check: passed
+  - INFO: Denops status: `stopped`
+  - ERROR: Denops is stopped. Execute `:message` command to find reasons.
 
-
-## Create module and publishing
-
-TBD
-
-
-## FAQ
-
-### ...
-
-TBD
-
-
-## Related projects
+```
