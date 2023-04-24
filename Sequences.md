@@ -44,8 +44,12 @@ denopsdeno ->> denopsworker: Spawn worker thread
 denopsdeno ->> denopsworker: Tell plugin script URL and meta
 denopsworker ->> denopsworker: Initialize denops session
 denopsworker -) vim: Fire User DenopsSystemPluginPre:{plugin}
+vim -->> denopsvim: Notify User DenopsSystemPluginPre:{plugin}
+denopsvim -) vim: Fire User DenopsPluginPre:{plugin}
 denopsworker ->> denopsworker: Call "main" function of the script
 denopsworker -) vim: Fire User DenopsSystemPluginPost:{plugin}
+vim -->> denopsvim: Notify User DenopsSystemPluginPost:{plugin}
+denopsvim -) vim: Fire User DenopsPluginPost:{plugin}
 end
 ```
 
