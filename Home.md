@@ -34,3 +34,8 @@ denops: health#denops#check
   - ERROR: Denops is stopped. Execute `:message` command to find reasons.
 
 ```
+
+## Why are plugins that use denops.vim (ddc.vim, ddu.vim, etc.) slow to start on Windows?
+
+Antivirus software may be the cause.
+Excluding the deno cache directory ("%LOCALAPPDATA%\deno") from the scan may improve the problem.
