@@ -1,4 +1,4 @@
-Before denops v6, denops spawned worker threads for each plugin to isolate the plugin environment. After denops v6, denops spawns worker threads for each Vim/Neovim connection to isolate the Vim/Neovim process environment.
+Before denops v6, denops spawned worker threads for each plugin to isolate the plugin environment (workers per plugins). After denops v6, denops spawns worker threads for each Vim/Neovim connection to isolate the Vim/Neovim process environment (workers per connections).
 
 The following illustrates the startup time performance difference between v5 and v6. In the results, the term "Daily" refers to my daily environment, while "Massive" denotes an environment with 100 dummy denops plugins (generated using [denops-massive-plugins-tester](https://github.com/vim-denops/denops-massive-plugins-tester)).
 
