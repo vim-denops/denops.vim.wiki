@@ -2,7 +2,9 @@
 
 ## How to find the reason why denops.vim does not work?
 
-Users can find the detailed reason by using `checkhealth` command in Neovim or `CheckHealth` command in Vim with [rhysd/vim-healthcheck](https://github.com/rhysd/vim-healthcheck) like
+First, check the result of `:messages` command. Most of messages should be recorded in message history.
+
+Next, run health check by `checkhealth` command in Neovim or `CheckHealth` command in Vim with [rhysd/vim-healthcheck](https://github.com/rhysd/vim-healthcheck) like
 
 Neovim
 
