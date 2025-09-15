@@ -1,3 +1,6 @@
+Use the following vimrc to create a minimal vimrc to reproduce issues.
+Use it like `vim -u vimrc.min` or `nvim -u vimrc.min`.
+
 ```vim
 " vim -u vimrc.min
 " nvim -u vimrc.min
