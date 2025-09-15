@@ -32,3 +32,5 @@ command! Capture call s:capture()
 "----------------------------------------------------------------
 echomsg "Custom minimal vimrc has loaded"
 ```
+
+*Note: you may encounter a netrw issue when using `set packpath=.`*
